@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Crochet Bloom | Handmade With Love</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+        🌸 Handmade with love, crafted just for you! 🌸
+    </div>
+
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="#" class="logo">
+                <img src="client/logo.jpeg" alt="The Crochet Bloom Logo" onerror="this.style.display='none'">
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#products">Shop</a></li>
+
+                <li><a href="#about">About Us</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <button class="cart-btn" onclick="toggleCart()" aria-label="Open shopping bag">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    <span id="cartCount" aria-live="polite">0</span>
+
+                </button>
+
+                <button class="menu-btn" onclick="toggleMenu()">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <img src="client/The Crochet Bloom Handmade Banner.png" alt="The Crochet Bloom Handmade Banner">
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section class="features">
+
+        <div class="feature">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <h3>Handmade With Love</h3>
+
+            <p>Every piece is crafted with care.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-gem"></i>
+
+            <h3>Unique Designs</h3>
+
+            <p>Beautiful and special creations.</p>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>Easy Ordering</h3>
+
+            <p>Order directly through WhatsApp.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS SECTION -->
+
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+
+            <span>OUR HANDMADE COLLECTION</span>
+
+            <h2>Made With Love, Just For You</h2>
+
+            <p>
+                Explore our beautiful collection of handmade crochet products.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search your favourite products..."
+            >
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="filters">
+
+            <button class="filter-btn active" onclick="filterProducts('All', this)">
+                All Products
+            </button>
+
+            <button class="filter-btn" onclick="filterProducts('Hair Accessories', this)">
+                Hair Accessories
+            </button>
+
+            <button class="filter-btn" onclick="filterProducts('Crochet Clothing', this)">
+                Crochet Clothing
+            </button>
+
+            <button class="filter-btn" onclick="filterProducts('Handmade Flowers', this)">
+                Handmade Flowers
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCT CARDS -->
+
+        <div class="product-grid" id="productGrid"></div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <div class="about-image">
+
+            <img src="client/logo.jpeg" alt="The Crochet Bloom Logo" onerror="this.style.display='none'">
+
+        </div>
+
+        <div class="about-content">
+
+            <span>OUR LITTLE STORY</span>
+
+            <h2>Crafting Happiness, One Stitch At A Time.</h2>
+
+            <p>
+                Welcome to The Crochet Bloom, where creativity meets
+                handmade beauty.
+
+                We believe that every handmade creation carries a
+                special feeling. From beautiful crochet accessories
+                to unique handmade gifts, every piece is created
+                with love, patience and attention to detail.
+            </p>
+
+            <a href="#products" class="primary-btn">
+                Discover Our Products
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+
+    <section class="newsletter">
+
+        <h2>A Little Love In Every Stitch 💗</h2>
+
+        <p>
+            Discover handmade beauty and bring something special
+            into your everyday life.
+        </p>
+
+        <a href="#products" class="primary-btn">
+            Shop Collection
+        </a>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>We'd Love To Hear From You!</h2>
+
+            <p>
+                Have questions or want to place an order?
+                Connect with us directly.
+            </p>
+
+        </div>
+
+        <div class="contact-card">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            <h3>Order On WhatsApp</h3>
+
+            <p>03360875485</p>
+
+            <a
+                href="https://wa.me/923360875485"
+                target="_blank"
+                class="primary-btn"
+            >
+                Chat With Us
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>The Crochet Bloom 🌸</h2>
+
+        <p>Handmade With Love, Crafted With Care.</p>
+
+        <div class="social-links">
+
+            <a href="https://wa.me/923360875485" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 The Crochet Bloom. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- CART SIDEBAR -->
+
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()" aria-hidden="true"></div>
+
+    <div class="cart-sidebar" id="cartSidebar" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+
+        <div class="cart-header">
+
+            <div>
+                <h2 id="cartTitle">Your Shopping Bag 🛍️</h2>
+                <p id="cartItemCount" class="cart-item-count">0 items</p>
+            </div>
+
+            <button onclick="toggleCart()" aria-label="Close shopping bag">✕</button>
+
+        </div>
+
+        <div id="cartItems" class="cart-items">
+
+            <p class="empty-cart">Your shopping bag is empty.</p>
+
+        </div>
+
+        <div class="cart-footer">
+
+            <h3 id="cartTotal">Total: Rs. 0</h3>
+
+            <button class="checkout-btn" id="checkoutButton" onclick="checkout()" disabled>
+                Order On WhatsApp
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
